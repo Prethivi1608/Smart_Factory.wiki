@@ -1,21 +1,5 @@
 # SMART FACTORY - MULTI-ROBOT WAREHOUSE SYSTEM USING TURTLE BOTS
 
-### 1. OVERVIEW
-### 2. DEPENDENCIES
-* ###   SOFTWARE 
-* ###   HARDWARE
-### 3. INSTALLATION
-* ###   SOFTWARE 
-* ###   HARDWARE
-
-
-
-
-***
-
-
-
-
 ## OVERVIEW
 
 The project focuses on building a multi-robot warehouse system. The objective is to ease the warehouse operations. Justifying the objective, basically the a warehouse needs a robot performing the following tasks repeatedly:
