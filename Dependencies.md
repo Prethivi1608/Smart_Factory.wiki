@@ -1,6 +1,4 @@
-### SOFTWARE
-
-### TURTLE-BOT 
+## SOFTWARE 
 
 ### Basic
 
@@ -43,17 +41,16 @@ ros-humble-rqt-graph
 ros-humble-rviz2
 ```
 
-### HARDWARE (Add Images of the Turtlebots)
-### TURTLEBOT
+## HARDWARE (Add Images of the Turtlebots)
 
-### Top
+Top
 
-### Rear
+Rear
 
-### Four sides
+Four sides
 
-### Controls
+Controls
 
-### Indicators
+Indicators
 
-### Movements
+Movements
