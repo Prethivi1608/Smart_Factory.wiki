@@ -1,4 +1,18 @@
-## Adding Goals
+## Setting up the Turtlebots
+### Available Turtlebots - ROS2 Compatible
+* Turtlebot 11
+* Turtlebot 12
+* Turtlebot 13
+* Turtlebot 14
+* Turtlebot 20
+* Turtlebot 21
+
+### Connecting it to a network
+The host machine and the turtlebots have to be on the same network
+
+## Setting up on the Host Machine
+
+### Adding Goals
 
 In a new terminal(CTRL+ALT+T)
 
@@ -27,7 +41,7 @@ Choose the drop location:
 2
 ```
 
-## Launching Robots
+### Launching Robots
 
 After Adding goals, in a new terminal(CTRL+ALT+T)
 
