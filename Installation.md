@@ -1,5 +1,3 @@
-## INSTALLATION
-
 ### HARDWARE
 (Add Images of the hardware) -- Labelled parts of TurtleBot
 
