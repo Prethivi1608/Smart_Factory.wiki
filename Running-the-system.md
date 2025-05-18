@@ -1,6 +1,8 @@
+## Adding Goals
+
 In a new terminal(CTRL+ALT+T)
 
-* Run this command to launch the robot
+* Run this command to launch the goals
 ```bash
 ros2 launch smart_factory_bringup goal_bringup.launch.py
 ```
@@ -24,6 +26,8 @@ Choose the drop location:
 2. Shelf 2
 2
 ```
+
+## Launching Robots
 
 After Adding goals, in a new terminal(CTRL+ALT+T)
 
