@@ -1,5 +1,3 @@
-## DEPENDENCIES
-
 ### SOFTWARE
 
 ### TURTLE-BOT 
