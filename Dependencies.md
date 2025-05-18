@@ -1,4 +1,4 @@
-## SOFTWARE 
+## Software
 
 ### Basic
 
@@ -41,7 +41,7 @@ ros-humble-rqt-graph
 ros-humble-rviz2
 ```
 
-## HARDWARE (Add Images of the Turtlebots)
+## Hardware (Add Images of the Turtlebots)
 
 Top
 
