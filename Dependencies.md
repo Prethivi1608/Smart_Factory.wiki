@@ -1,6 +1,6 @@
 ## Software
 
-### Basic
+### Turtlebot Packages
 
 ``` bash
 ros-humble-turtlebot3
@@ -39,6 +39,11 @@ ros-humble-std-msgs
 ros-humble-rqt
 ros-humble-rqt-graph
 ros-humble-rviz2
+```
+
+### Perception and Object Detection
+``` bash
+pip install ultralytics
 ```
 
 ## Hardware (Add Images of the Turtlebots)
