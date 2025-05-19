@@ -1,5 +1,6 @@
 ## Hardware
-(Add Images of the hardware) -- Labelled parts of TurtleBot
+
+![Turtlebot Images](https://github.com/Prethivi1608/Smart_Factory/blob/main/smart_factory_ws/TUETLEBOT.jpg)
 
 ## Environment
 (Add images of the environment)
