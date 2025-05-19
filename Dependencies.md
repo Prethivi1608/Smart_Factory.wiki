@@ -48,14 +48,4 @@ pip install ultralytics
 
 ## Hardware (Add Images of the Turtlebots)
 
-Top
 
-Rear
-
-Four sides
-
-Controls
-
-Indicators
-
-Movements
