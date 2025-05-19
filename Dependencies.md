@@ -46,6 +46,8 @@ ros-humble-rviz2
 pip install ultralytics
 ```
 
-## Hardware (Add Images of the Turtlebots)
+## Hardware
+
+Turtlebots
 
 ![Turtlebot](https://github.com/Prethivi1608/Smart_Factory/blob/main/smart_factory_ws/TUETLEBOT.jpg)
