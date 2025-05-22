@@ -26,7 +26,7 @@ ros-humble-geometry-msgs
 ros-humble-nav-msgs
 ```
 
-### Simulation (Gazebo)
+### Gazebo (Simulations)
 ``` bash
 ros-humble-gazebo-ros-pkgs
 ros-humble-turtlebot3-gazebo
