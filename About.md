@@ -5,7 +5,7 @@ The project focuses on building a multi-robot warehouse system. The objective is
 * identifies and picks the object to be picked
 * drops it in the drop location
 
-The ultimate goal is to make 'n' number of robots perform the above task with coordination and without collision. 
+The ultimate goal is to make 'n' number of robots perform the above task with coordination and without collision in both simulation and real world.
 
 ## Features
 
