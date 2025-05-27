@@ -1,4 +1,10 @@
 # Simulation
+### Launch the Multi-bot
+```bash
+ros2 launch smart_factory_simulations multi_robot.launch.py 
+```
+Expected Output
+**######## <-------**
 
 
 # Real World
@@ -13,6 +19,55 @@
 
 ### Connecting it to a network
 The host machine and the turtlebots have to be on the same network
+
+### Connecting to the turtlebot via ssh
+
+Terminal 1(CTRL+ALT+T)
+
+```bash
+ssh ubuntu@192.168.0.2<robot_ID>
+```
+
+Output
+* It asks for the password of the turtlebot
+* Enter the password and press ENTER.
+```gnix
+password:
+```
+
+### Setting up ROS DOMAIN ID
+```bash
+export ROS_DOMAIN_ID=<number>
+```
+
+### Launch the robot
+```bash
+ros2 launch multi_robot_bringup namespaced_robot.launch.py namespace:=<robot_name>
+```
+
+Terminal 2(CTRL+ALT+T)
+
+```bash
+ssh ubuntu@192.168.0.2<robot_ID>
+```
+
+Output
+* It asks for the password of the turtlebot
+* Enter the password and press ENTER.
+
+```gnix
+password:
+```
+
+### Setting up ROS DOMAIN ID
+```bash
+export ROS_DOMAIN_ID=<number>
+```
+
+### Run the camera node
+```bash
+ros2 run camera_ros camera_node --ros-args -p format:=<MJPEG><RGB888> --ros-args -p width:=180 --ros-args -p height:=120 --ros-args -r camera/image_raw:=<robot_name>/camera/image_raw
+```
 
 ## Setting up on the Host Machine
 
