@@ -1,9 +1,5 @@
-## Hardware
-
-![Turtlebot Images](https://github.com/Prethivi1608/Smart_Factory/blob/main/smart_factory_ws/TUETLEBOT.jpg)
-
 ## Environment
-(Add images of the environment)
+![Environment](https://github.com/Prethivi1608/Smart_Factory/blob/main/smart_factory_ws/WhatsApp%20Image%202025-05-22%20at%2010.26.20%20PM.jpeg)
 
 ## Software
 
