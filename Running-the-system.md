@@ -77,7 +77,7 @@ In a new terminal(CTRL+ALT+T)
 
 * Run this command to launch the goals
 ```bash
-ros2 launch smart_factory_bringup goal_bringup.launch.py
+ros2 launch smart_factory goal_assigner.py
 ```
 
 Follow the command line to enter the number of goals: (In this case -> Pick Red Pringles from Shelf 1 and drop it at Shelf 2)
@@ -102,6 +102,8 @@ Choose the drop location:
 
 ### Launching Robots
 
+###Launching Robot-1
+
 After Adding goals, in a new terminal(CTRL+ALT+T)
 
 * Run this command to launch the robot
@@ -115,7 +117,7 @@ Follow the command line (For example - Robot ID : Its the number on top of Turtl
 
 Output:
 ```gnix
-Enter the Robot_ID: 13
-Enter the Robot Number: 1
+Enter the Robot_ID: <robot_id>
+Enter the Robot Number: <robot_number>
 ```
-(example:Robot13's lidar should start spinning. This means that Robot has started. (Robot will navigate to the pick up location))
+
