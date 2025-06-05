@@ -1,11 +1,15 @@
 # Simulation
 ### Launch the Multi-bot
 ```bash
-ros2 launch smart_factory_simulations multi_robot.launch.py 
+ros2 launch smart_factory_simulations multi_robot_bringup.launch.py 
 ```
-Expected Output
-**######## <-------**
 
+### Launch the Nav2 Instance
+```bash
+ros2 launch smart_factory_simulations multi_robot_nav2.launch.py 
+```
+
+Output Images are added in Output and results sections
 
 # Real World
 ## Setting up the Turtlebots
@@ -69,7 +73,9 @@ export ROS_DOMAIN_ID=<number>
 ros2 run camera_ros camera_node --ros-args -p format:=<MJPEG><RGB888> --ros-args -p width:=180 --ros-args -p height:=120 --ros-args -r camera/image_raw:=<robot_name>/camera/image_raw
 ```
 
-## Setting up on the Host Machine
+## Launching Goals and Multi-Robots
+
+After Setting up the robots(applies to both simulation and real world), perform the following steps.
 
 ### Adding Goals
 
@@ -77,7 +83,7 @@ In a new terminal(CTRL+ALT+T)
 
 * Run this command to launch the goals
 ```bash
-ros2 launch smart_factory goal_assigner.py
+ros2 run smart_factory goal_assigner.py
 ```
 
 Follow the command line to enter the number of goals: (In this case -> Pick Red Pringles from Shelf 1 and drop it at Shelf 2)
@@ -100,9 +106,13 @@ Choose the drop location:
 2
 ```
 
-### Launching Robots
+### Launching Nav2 Instance
+* Run this command to launch the nav2
+```bash
+ros2 launch turtlebot3_multi_robot multi_robot_nav2_bringup.launch.py
+```
 
-###Launching Robot-1
+### Launching Robots
 
 After Adding goals, in a new terminal(CTRL+ALT+T)
 
@@ -113,7 +123,9 @@ ros2 launch smart_factory_bringup robot_bringup.launch.py
 
 Follow the command line (For example - Robot ID : Its the number on top of Turtle-bot. Robot Number : Allocated number of the robot) 
 
-(--Add the image of the turtlebot top showing RobotID--)
+![Turtlebot](https://github.com/Prethivi1608/Smart_Factory/blob/main/smart_factory_ws/documentation_images/TUETLEBOT.jpg) 
+
+From the Above image 13 is the RobotID
 
 Output:
 ```gnix
@@ -121,3 +133,8 @@ Enter the Robot_ID: <robot_id>
 Enter the Robot Number: <robot_number>
 ```
 
+Enter the robot_id and robot_number.
+
+(Robot<robot_id> will move to the pick up point)
+
+**Repeat the same for the second robot**
